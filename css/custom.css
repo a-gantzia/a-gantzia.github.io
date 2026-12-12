@@ -1,0 +1,21 @@
+/* Accent color and "Beyond work" section */
+:root { --accent: #e8674a; --accent-dark: #c9502f; --accent-soft: #fdeee9; }
+
+.welcome-text h1 span, .welcome-text #typed span { color: var(--accent); }
+.welcome-text .social-icons a:hover { color: var(--accent); }
+.title-small { color: var(--accent) !important; }
+.project_button { background-color: var(--accent); }
+.project_button:hover { background-color: var(--accent-dark); color: #fff; }
+.portfolio .mixitup-control-active { color: var(--accent) !important; border-bottom-color: var(--accent); }
+.contact a, .about-text a { color: var(--accent-dark); }
+
+.fun-fact { background: #fafafa; }
+.fun-fact .beyond-header { text-align: center; padding-bottom: 30px; }
+.fun-fact .count { background: #fff; border: 1px solid #ececec; border-top: 4px solid var(--accent); border-radius: 6px; padding: 28px 16px; margin-bottom: 30px; height: calc(100% - 30px); }
+.fun-fact .count i { color: var(--accent); font-size: 32px; padding-bottom: 6px; }
+.fun-fact h3, .fun-item .counter { color: #2d2d2d; }
+.fun-fact h6 { color: #555; }
+.fun-fact .count-underline { background: var(--accent); }
+.fun-fact .fun-note { color: #6e6e6e; font-size: 14px; margin: 10px 0 0; }
+.fun-fact .fun-note a { color: var(--accent-dark); font-weight: 600; }
+.fun-fact .row.beyond-row { display: flex; flex-wrap: wrap; }
