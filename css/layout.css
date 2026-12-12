@@ -66,3 +66,10 @@
 .connect-loc { text-align: center; color: #bdbdbd; font-size: 15px; margin: 10px 0 0; }
 .connect-loc i { color: var(--accent); margin-right: 6px; }
 @media (max-width: 575px) { .connect .section-title { font-size: 34px; } .connect-email { font-size: 16px; padding: 12px 20px; } }
+
+/* ---------- Skills ---------- */
+.skills-header { text-align: center; padding-bottom: 30px; }
+.skills-row { display: flex; flex-wrap: wrap; }
+.skill-card { background: #fff; border: 1px solid #e6e6e6; border-radius: 6px; padding: 22px; margin-bottom: 30px; height: calc(100% - 30px); }
+.skill-card h5 { font-size: 18px; font-weight: 800; color: #2d2d2d; margin: 0 0 6px; }
+.skill-card .skill-where { font-size: 14px; color: #6e6e6e; line-height: 1.5; margin-bottom: 14px; }
