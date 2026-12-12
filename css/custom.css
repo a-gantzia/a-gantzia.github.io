@@ -20,3 +20,6 @@
 .fun-fact .fun-note a { color: var(--accent-dark); font-weight: 600; }
 .fun-fact .row.beyond-row { display: flex; flex-wrap: wrap; }
 .fun-fact h3.hobby { font-size: 22px; font-weight: 600; padding: 6px 0 10px; }
+
+/* Keep the about photo in proportion: crop to fill the column instead of stretching */
+.about-img img { object-fit: cover; object-position: center top; }
