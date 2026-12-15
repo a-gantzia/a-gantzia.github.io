@@ -85,7 +85,7 @@
 .proj-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .4s; }
 .proj-img-chart img { object-fit: contain; background: #fff; }
 a.proj-img:hover img { transform: scale(1.03); }
-.proj-badge { position: absolute; top: 12px; left: 12px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 12px; }
+.proj-badge { position: absolute; top: 12px; right: 12px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: 12px; }
 .proj-body { padding: 22px 22px 20px; display: flex; flex-direction: column; flex: 1; }
 .proj-body h5 { font-size: 19px; font-weight: 800; color: #2d2d2d; line-height: 1.3; margin: 0 0 10px; }
 .proj-body p { color: #555; font-size: 15px; line-height: 1.55; margin-bottom: 10px; }
