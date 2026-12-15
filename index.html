@@ -27,7 +27,8 @@
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/animate.min.css">
     <link rel="stylesheet" href="css/custom.css">
-    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/layout.css?v=2">
+    <link rel="stylesheet" href="css/projects.css?v=1">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
     <!---title logo icon-->
@@ -385,43 +386,39 @@
         <div class="projects-header">
             <p class="title-small">PROJECTS</p>
             <h4 class="section-title">Things I've built</h4>
-            <p class="projects-lead">Live ML apps you can open right now, plus research and school work. Each one starts from a real problem.</p>
+            <p class="projects-lead">Live ML apps you can open right now, plus research and school work.</p>
         </div>
 
-        <h5 class="projects-subhead">Live ML apps</h5>
-        <div class="row proj-row">
-            <div class="col-lg-6 col-md-12">
-                <article class="proj-card">
-                    <a class="proj-img" href="https://a-gantzia.github.io/next-read/" target="_blank" rel="noopener">
-                        <img src="images/projects/next-read.jpg" alt="Next Read app: pick books you loved, get recommendations" loading="lazy">
-                        <span class="proj-badge">Live app</span>
-                    </a>
-                    <div class="proj-body">
-                        <h5>Next Read: book recommendations from 6 million ratings</h5>
-                        <p class="proj-metric"><strong>44% recall@20</strong> on readers the model never saw, vs 13% for a most-popular list</p>
-                        <p><span class="proj-label">Problem.</span> "Most popular" lists hand everyone the same books. Pick three books you loved and it finds what readers with your taste loved next, with a "because you liked" reason for each pick.</p>
-                        <p><span class="proj-label">Why I built it.</span> I've read over 1,300 books, and I wanted recommendations that stay private: the whole model runs in your browser, with no server.</p>
-                        <div class="chips proj-chips"><span>Recommender systems</span><span>EASE collaborative filtering</span><span>Offline evaluation (recall, NDCG)</span><span>Model compression, 400 MB to 3.6 MB</span><span>In-browser inference</span><span>CI/CD</span></div>
-                        <div class="button_container">
-                            <a href="https://a-gantzia.github.io/next-read/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
-                            <a href="https://github.com/a-gantzia/next-read" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
-                        </div>
-                    </div>
-                </article>
+        <article class="pj-card pj-hero">
+            <a class="pj-shot" href="https://a-gantzia.github.io/next-read/" target="_blank" rel="noopener">
+                <img src="images/projects/next-read-lg.jpg" alt="Next Read app: pick books you loved, get recommendations" loading="lazy">
+            </a>
+            <div class="pj-body">
+                <p class="pj-kicker">Live app &middot; Recommender system</p>
+                <h3 class="pj-title">Next Read</h3>
+                <p class="pj-desc">Tell it three books you loved and it finds what readers with your taste loved next. The model runs in your browser, so your picks stay private.</p>
+                <div class="pj-stat"><strong>44%</strong><span>recall@20 on readers it never saw, vs 13% for a most-popular list</span></div>
+                <div class="pj-tags"><span>Collaborative filtering</span><span>Offline evaluation</span><span>Model compression</span><span>In-browser inference</span></div>
+                <div class="pj-buttons">
+                    <a href="https://a-gantzia.github.io/next-read/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
+                    <a href="https://github.com/a-gantzia/next-read" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                </div>
             </div>
+        </article>
+
+        <div class="row pj-row">
             <div class="col-lg-6 col-md-12">
-                <article class="proj-card">
-                    <a class="proj-img" href="https://a-gantzia.github.io/plant-pal/" target="_blank" rel="noopener">
-                        <img src="images/projects/plant-pal.jpg" alt="Plant Pal app: name a houseplant from a photo" loading="lazy">
-                        <span class="proj-badge">Live app</span>
+                <article class="pj-card pj-feature">
+                    <a class="pj-shot" href="https://a-gantzia.github.io/plant-pal/" target="_blank" rel="noopener">
+                        <img src="images/projects/plant-pal-lg.jpg" alt="Plant Pal app: name a houseplant from a photo" loading="lazy">
                     </a>
-                    <div class="proj-body">
-                        <h5>Plant Pal: name a houseplant from a photo</h5>
-                        <p class="proj-metric"><strong>38 houseplants, zero labeled training photos.</strong> The vision-language model runs in your browser.</p>
-                        <p><span class="proj-label">Problem.</span> People buy plants without knowing their names, so they can't look up light, water or whether the plant is safe for a cat. Most plant ID apps upload your photo to a server.</p>
-                        <p><span class="proj-label">Why I built it.</span> I wanted an identifier that keeps the photo on the device and says "not sure" or "that's not a plant" instead of guessing.</p>
-                        <div class="chips proj-chips"><span>Computer vision</span><span>Zero-shot CLIP</span><span>Prompt ensembling</span><span>Abstaining on low confidence</span><span>8-bit quantised embeddings</span><span>WebGPU, transformers.js</span></div>
-                        <div class="button_container">
+                    <div class="pj-body">
+                        <p class="pj-kicker">Live app &middot; Computer vision</p>
+                        <h3 class="pj-title">Plant Pal</h3>
+                        <p class="pj-desc">Snap a houseplant to get its name and care tips. The photo never leaves your phone, and it says "not sure" instead of guessing.</p>
+                        <div class="pj-stat"><strong>38</strong><span>houseplants recognised with zero labeled training photos</span></div>
+                        <div class="pj-tags"><span>Zero-shot CLIP</span><span>Prompt ensembling</span><span>WebGPU</span></div>
+                        <div class="pj-buttons">
                             <a href="https://a-gantzia.github.io/plant-pal/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
                             <a href="https://github.com/a-gantzia/plant-pal" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
                         </div>
@@ -429,36 +426,17 @@
                 </article>
             </div>
             <div class="col-lg-6 col-md-12">
-                <article class="proj-card">
-                    <div class="proj-img proj-img-chart">
-                        <img src="images/projects/uplift-engine.jpg" alt="Qini curves comparing four uplift models" loading="lazy">
-                    </div>
-                    <div class="proj-body">
-                        <h5>Uplift engine: who should get the promotion?</h5>
-                        <p class="proj-metric"><strong>Targeting the top 20%</strong> by predicted uplift gave 950 extra visits, more than the 885 from treating everyone</p>
-                        <p><span class="proj-label">Problem.</span> An A/B test says whether a promotion works on average. A budget needs to know for whom. Ranking users by how likely they are to convert sends discounts to people who would have bought anyway.</p>
-                        <p><span class="proj-label">Why I built it.</span> After running experiments at work, "did it work?" is always followed by "for whom?". This takes a randomized test end to end: readout, uplift models, a targeting policy and an API, tested on synthetic data with a known answer and ready for Criteo's public uplift dataset.</p>
-                        <div class="chips proj-chips"><span>Causal inference</span><span>Uplift modeling (S, T, X-learners)</span><span>LightGBM</span><span>Qini, AUUC, bootstrap CIs</span><span>CUPAC variance reduction</span><span>FastAPI, Streamlit, Docker</span><span>29 tests, CI</span></div>
-                        <!-- Links hidden until github.com/a-gantzia/uplift-engine is public:
-                        <div class="button_container">
-                            <a href="https://github.com/a-gantzia/uplift-engine" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
-                        </div> -->
-                    </div>
-                </article>
-            </div>
-            <div class="col-lg-6 col-md-12">
-                <article class="proj-card">
-                    <a class="proj-img" href="https://a-gantzia.github.io/clear-skies/" target="_blank" rel="noopener">
-                        <img src="images/projects/clear-skies.jpg" alt="Clear Skies app: tonight's stargazing plan" loading="lazy">
-                        <span class="proj-badge">Live app</span>
+                <article class="pj-card pj-feature">
+                    <a class="pj-shot" href="https://a-gantzia.github.io/clear-skies/" target="_blank" rel="noopener">
+                        <img src="images/projects/clear-skies-lg.jpg" alt="Clear Skies app: tonight's stargazing plan" loading="lazy">
                     </a>
-                    <div class="proj-body">
-                        <h5>Clear Skies: the best stargazing plan for tonight</h5>
-                        <p class="proj-metric"><strong>11.7% higher view quality than a greedy plan,</strong> and better on all 468 benchmark nights</p>
-                        <p><span class="proj-label">Problem.</span> With two hours outside, some targets are about to set, others are still rising and the Moon washes out the galaxies near it. "Look at whatever's best right now" wastes the early slots.</p>
-                        <p><span class="proj-label">Why I built it.</span> It's an assignment problem in disguise, so it can be solved exactly: one target per 15-minute slot, with the Moon and the cloud forecast factored in.</p>
-                        <div class="chips proj-chips"><span>Optimization</span><span>Hungarian algorithm</span><span>Scoring model design</span><span>Benchmarking against baselines</span><span>Live weather API</span></div>
-                        <div class="button_container">
+                    <div class="pj-body">
+                        <p class="pj-kicker">Live app &middot; Optimization</p>
+                        <h3 class="pj-title">Clear Skies</h3>
+                        <p class="pj-desc">Plans the best order to see the night sky, one target per 15 minutes, with the Moon and the cloud forecast factored in.</p>
+                        <div class="pj-stat"><strong>+11.7%</strong><span>view quality vs a greedy plan, over 468 test nights</span></div>
+                        <div class="pj-tags"><span>Hungarian algorithm</span><span>Scoring model</span><span>Weather API</span></div>
+                        <div class="pj-buttons">
                             <a href="https://a-gantzia.github.io/clear-skies/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
                             <a href="https://github.com/a-gantzia/clear-skies" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
                         </div>
@@ -467,64 +445,52 @@
             </div>
         </div>
 
-        <h5 class="projects-subhead">Research and school projects</h5>
-        <div class="row proj-row">
-            <div class="col-lg-3 col-md-6 col-sm-12">
-                <article class="proj-card proj-card-small">
-                    <div class="proj-img"><img src="images/projects/books.jpg" alt="Book covers" loading="lazy"></div>
-                    <div class="proj-body">
-                        <h5>Can you judge a book by its cover?</h5>
-                        <p>Predicted Kindle bestsellers from covers and titles: <strong>80% accuracy</strong> against a 51% baseline.</p>
-                        <div class="chips proj-chips"><span>Transfer learning</span><span>VGG16, ResNet152</span><span>Multimodal CNN + LSTM</span><span>Optuna</span></div>
-                        <p class="proj-date">2024</p>
-                        <div class="button_container">
-                            <a href="https://github.com/a-gantzia/judging-book-covers-and-titles" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
-                            <a href="docs/projects/Judging books Report.pdf" class="project_button project_button-ghost">Report</a>
-                        </div>
-                    </div>
+        <h5 class="pj-subhead">More projects</h5>
+        <div class="row pj-row justify-content-center">
+            <div class="col-lg-4 col-md-6">
+                <article class="pj-card pj-mini">
+                    <p class="pj-kicker">Causal ML</p>
+                    <h4 class="pj-title">Uplift engine</h4>
+                    <p class="pj-desc">Finds who a promotion actually changes. Targeting the top 20% gave 950 extra visits, more than the 885 from treating everyone.</p>
+                    <div class="pj-tags"><span>Uplift modeling</span><span>LightGBM</span><span>FastAPI</span></div>
+                    <!-- Link once github.com/a-gantzia/uplift-engine is public:
+                    <p class="pj-links"><a href="https://github.com/a-gantzia/uplift-engine" target="_blank" rel="noopener">Code</a></p> -->
                 </article>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12">
-                <article class="proj-card proj-card-small">
-                    <div class="proj-img"><img src="images/projects/graph-db.jpg" alt="Graph data model" loading="lazy"></div>
-                    <div class="proj-body">
-                        <h5>Data Virtual Machines (IEEE Big Data 2022)</h5>
-                        <p>Co-authored paper on a graph-based model that lets non-engineers explore and query an organization's data visually.</p>
-                        <div class="chips proj-chips"><span>Graph data models</span><span>Data engineering</span><span>Published research</span></div>
-                        <p class="proj-date">2022</p>
-                        <div class="button_container">
-                            <a href="https://ieeexplore.ieee.org/document/10020508" class="project_button project_button-ghost" target="_blank" rel="noopener">Paper</a>
-                        </div>
-                    </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="pj-card pj-mini">
+                    <p class="pj-kicker">Deep learning &middot; 2024</p>
+                    <h4 class="pj-title">Judging a book by its cover</h4>
+                    <p class="pj-desc">Predicted Kindle bestsellers from covers and titles with 80% accuracy, against a 51% baseline.</p>
+                    <div class="pj-tags"><span>Transfer learning</span><span>CNN + LSTM</span><span>Optuna</span></div>
+                    <p class="pj-links"><a href="https://github.com/a-gantzia/judging-book-covers-and-titles" target="_blank" rel="noopener">Code</a><a href="docs/projects/Judging books Report.pdf">Report</a></p>
                 </article>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12">
-                <article class="proj-card proj-card-small">
-                    <div class="proj-img"><img src="images/projects/diagnostics.jpg" alt="Fetal health monitoring" loading="lazy"></div>
-                    <div class="proj-body">
-                        <h5>Fetal health from CTG scans</h5>
-                        <p>Classified fetal health as healthy, suspect or pathological, using interpretable clustering.</p>
-                        <div class="chips proj-chips"><span>Multi-class classification</span><span>Interpretable ML</span><span>Optimization</span></div>
-                        <p class="proj-date">2023</p>
-                        <div class="button_container">
-                            <a href="docs/projects/Neonatal Diagnostics Project Report.pdf" class="project_button project_button-ghost">Report</a>
-                            <a href="docs/projects/Neonatal Diagnostics Presentation.pdf" class="project_button project_button-ghost">Slides</a>
-                        </div>
-                    </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="pj-card pj-mini">
+                    <p class="pj-kicker">Team project &middot; 2023</p>
+                    <h4 class="pj-title">TechSight: what should a data job pay?</h4>
+                    <p class="pj-desc">A salary model with 29% lower error than the median baseline, plus a job matcher, in one Streamlit app.</p>
+                    <div class="pj-tags"><span>Gradient boosting</span><span>TF-IDF</span><span>Streamlit</span></div>
+                    <p class="pj-links"><a href="https://github.com/a-gantzia/job-postings" target="_blank" rel="noopener">Code</a></p>
                 </article>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-12">
-                <article class="proj-card proj-card-small">
-                    <div class="proj-img"><img src="images/projects/techsight.jpg" alt="Average data salary by US state" loading="lazy"></div>
-                    <div class="proj-body">
-                        <h5>TechSight: what should a data job pay?</h5>
-                        <p>Team Streamlit app: a salary model that cuts error by 29% against the median, plus a job matcher.</p>
-                        <div class="chips proj-chips"><span>Gradient boosting</span><span>TF-IDF matching</span><span>Fine-tuned text classifier</span><span>Streamlit</span></div>
-                        <p class="proj-date">Team project, 2023</p>
-                        <div class="button_container">
-                            <a href="https://github.com/a-gantzia/job-postings" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
-                        </div>
-                    </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="pj-card pj-mini">
+                    <p class="pj-kicker">Research &middot; 2022</p>
+                    <h4 class="pj-title">Data Virtual Machines</h4>
+                    <p class="pj-desc">Co-authored IEEE Big Data paper on a graph model that lets non-engineers explore an organization's data visually.</p>
+                    <div class="pj-tags"><span>Graph data models</span><span>Published research</span></div>
+                    <p class="pj-links"><a href="https://ieeexplore.ieee.org/document/10020508" target="_blank" rel="noopener">Paper</a></p>
+                </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <article class="pj-card pj-mini">
+                    <p class="pj-kicker">School project &middot; 2023</p>
+                    <h4 class="pj-title">Fetal health from CTG scans</h4>
+                    <p class="pj-desc">Classified fetal health as healthy, suspect or pathological with interpretable clustering.</p>
+                    <div class="pj-tags"><span>Classification</span><span>Interpretable ML</span></div>
+                    <p class="pj-links"><a href="docs/projects/Neonatal Diagnostics Project Report.pdf">Report</a><a href="docs/projects/Neonatal Diagnostics Presentation.pdf">Slides</a></p>
                 </article>
             </div>
         </div>
