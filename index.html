@@ -380,125 +380,155 @@
 <!--End Skills Section-->
 
 <!--Start Portfolio Section-->
-<section class="portfolio padding-style1" id="portfolio">
-    <div class="portfolio-header">
-        <p class="title-small">SCHOOL AND SIDE PROJECTS</p>
-        <h4 class="section-title">More projects</h4>
-    </div>
-    <div class="portfolio-content">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 col-sm-12">
-                    <div class="portfolio-content-head">
-                        <ul class="controls">
-                            <li class="filter" data-filter="all">ALL</li>
-                            <li class="filter" data-filter=".machine-learning">MACHINE LEARNING</li>
-                            <li class="filter" data-filter=".optimization">OPTIMIZATION</li>
-                            <li class="filter" data-filter=".publications">PUBLICATIONS</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-12 col-sm-12 col-xs-12">
-                    <div class="portfolio-content-items">
-                        <div class="row">
-                            <!-- FEATURED PROJECT SLOT: the new end-to-end ML showcase project goes here, first in the grid.
-                                 Copy this block, remove the comment markers, and fill in the title, text, image and links.
-                            <div class="col-md-6 col-sm-12 col-xs-12 mix ai machine-learning">
-                                <div class="portfolio-item">
-                                    <div class="portfolio-img">
-                                        <img src="images/projects/NEW-PROJECT.png" alt="NEW PROJECT TITLE" class="img-responsive">
-                                    </div>
-                                    <div class="portfolio-details">
-                                        <h6 class="deatil-title">NEW PROJECT TITLE</h6>
-                                        <p>One or two sentences: the problem, the model, and what the end-to-end pipeline does (data, training, evaluation, deployment).</p>
-                                        <p><b>Stack:</b> Python, ...</p>
-                                        <p><b>Date:</b> YYYY-MM-DD</p>
-                                        <div class="button_container">
-                                            <a href="https://github.com/a-gantzia/REPO" class="project_button"><i class="fab fa-github"></i>Code</a>
-                                            <a href="DEMO-URL" class="project_button">Live demo</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            -->
-                            <div class="col-md-6 col-sm-12 col-xs-12 mix ai machine-learning">
-                                <div class="portfolio-item">
-                                    <div class="portfolio-img">
-                                        <img src="images/projects/books.jpg" alt="portfolio" class="img-responsive">
-                                    </div>
-                                    <div class="portfolio-details">
-                                        <h6 class="deatil-title">Kindle bestseller prediction with multimodal transfer learning using book covers and titles</h6>
-                                        <p>I investigate the impact of kindle book cover designs/titles on consumer purchasing decisions on Amazon,
-                                           hypothesizing that visually appealing covers increase sales. I employ vision and language models to create a binary classifier of book success.</p>
-                                        <p><b>Date:</b> 2024-03-11</p>
-                                        <div class="button_container">
-                                            <a href="docs/projects/Judging books Presentation.pdf" class="project_button">Presentation</a>
-                                            <a href="docs/projects/Judging books Report.pdf" class="project_button">Project Report</a>
-                                            <a href="https://github.com/a-gantzia/judging-book-covers-and-titles" class="project_button">Code</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6 col-sm-12 col-xs-12 mix machine-learning">
-                                <div class="portfolio-item">
-                                    <div class="portfolio-img">
-                                        <img src="images/projects/diagnostics.jpg" alt="portfolio" class="img-responsive">
-                                    </div>
-                                    <div class="portfolio-details">
-                                        <h6 class="deatil-title">Prenatal diagnostics using fetal health classification with interpretable clustering</h6>
-                                        <p>I use machine learning and optimization models for an efficient and accurate classification of fetal health.
-                                           I employ a multi-class model to classify CTG features into three categories - healthy, suspect, and pathological.</p>
-                                        <p><b>Date:</b> 2023-12-12</p>
-                                        <div class="button_container">
-                                            <a href="docs/projects/Neonatal Diagnostics Presentation.pdf" class="project_button">Presentation</a>
-                                            <a href="docs/projects/Neonatal Diagnostics Project Report.pdf" class="project_button">Project Report</a>
-                                            <!-- Code button hidden: github.com/a-gantzia/fetal-health-classification is not public. Make the repo public, then restore:
-                                            <a href="https://github.com/a-gantzia/fetal-health-classification" class="project_button">Code</a> -->
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6 col-sm-12 col-xs-12 mix optimization">
-                                <div class="portfolio-item">
-                                    <div class="portfolio-img">
-                                        <img src="images/projects/parrot.jpg" alt="portfolio" class="img-responsive">
-                                    </div>
-                                    <div class="portfolio-details">
-                                        <h6 class="deatil-title">Selecting the optimal habitat for the reintroduction of the endangered thick-billed parrot to U.S. National Parks</h6>
-                                        <p>We modelled an integer optimization function to maximize habitat suitability to reintroduce the endangered species,
-                                           uniting various open source datasets of US National Parks, annual weather conditions and sightings of the food sources and predators of the parrot.</p>
-                                        <p><b>Date:</b> 2023-12-08</p>
-                                        <div class="button_container">
-                                            <a href="docs/projects/Saving the Thick Billed Parrot Presentation.pdf" class="project_button">Presentation</a>
-                                            <a href="docs/projects/Saving the Thick Billed Parrot Final Report.pdf" class="project_button">Project Report</a>
-                                        </div>  
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6 col-sm-12 col-xs-12 mix publications">
-                                <div class="portfolio-item">
-                                    <div class="portfolio-img">
-                                        <img src="images/projects/graph-db.jpg" alt="portfolio" class="img-responsive">
-                                    </div>
-                                    <div class="portfolio-details">
-                                        <h6 class="deatil-title">Data Virtual Machines: Simplifying data sharing, exploration & querying in big data environments</h6>
-                                        <p>Co-authored, academic paper published on 2022 IEEE International Conference on Big Data; Osaka, Japan</p>
-                                        <p>Publication presents a graph-based conceptual model, the Data Virtual Machine (DVM) representing data of an organization.
-                                           A DVM can be built quickly and agilely, using visual interfaces for schema and query management.
-                                           Dataframes over DVMs are expressed visually via a simple and intuitive tool, allowing, non-IT experts can be involved in dataframing.</p>
-                                        <p><b>Date:</b> 2022-12-20</p>
-                                        <div class="button_container">
-                                            <a href="https://ieeexplore.ieee.org/document/10020508" class="project_button">Paper</a>
-                                        </div>  
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Add more projects as needed -->
+<section class="portfolio projects padding-style1" id="portfolio">
+    <div class="container">
+        <div class="projects-header">
+            <p class="title-small">PROJECTS</p>
+            <h4 class="section-title">Things I've built</h4>
+            <p class="projects-lead">Live ML apps you can open right now, plus research and school work. Each one starts from a real problem.</p>
+        </div>
+
+        <h5 class="projects-subhead">Live ML apps</h5>
+        <div class="row proj-row">
+            <div class="col-lg-6 col-md-12">
+                <article class="proj-card">
+                    <a class="proj-img" href="https://a-gantzia.github.io/next-read/" target="_blank" rel="noopener">
+                        <img src="images/projects/next-read.jpg" alt="Next Read app: pick books you loved, get recommendations" loading="lazy">
+                        <span class="proj-badge">Live app</span>
+                    </a>
+                    <div class="proj-body">
+                        <h5>Next Read: book recommendations from 6 million ratings</h5>
+                        <p class="proj-metric"><strong>44% recall@20</strong> on readers the model never saw, vs 13% for a most-popular list</p>
+                        <p><span class="proj-label">Problem.</span> "Most popular" lists hand everyone the same books. Pick three books you loved and it finds what readers with your taste loved next, with a "because you liked" reason for each pick.</p>
+                        <p><span class="proj-label">Why I built it.</span> I've read over 1,300 books, and I wanted recommendations that stay private: the whole model runs in your browser, with no server.</p>
+                        <div class="chips proj-chips"><span>Recommender systems</span><span>EASE collaborative filtering</span><span>Offline evaluation (recall, NDCG)</span><span>Model compression, 400 MB to 3.6 MB</span><span>In-browser inference</span><span>CI/CD</span></div>
+                        <div class="button_container">
+                            <a href="https://a-gantzia.github.io/next-read/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
+                            <a href="https://github.com/a-gantzia/next-read" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
                         </div>
                     </div>
-                </div>
+                </article>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <article class="proj-card">
+                    <a class="proj-img" href="https://a-gantzia.github.io/plant-pal/" target="_blank" rel="noopener">
+                        <img src="images/projects/plant-pal.jpg" alt="Plant Pal app: name a houseplant from a photo" loading="lazy">
+                        <span class="proj-badge">Live app</span>
+                    </a>
+                    <div class="proj-body">
+                        <h5>Plant Pal: name a houseplant from a photo</h5>
+                        <p class="proj-metric"><strong>38 houseplants, zero labeled training photos.</strong> The vision-language model runs in your browser.</p>
+                        <p><span class="proj-label">Problem.</span> People buy plants without knowing their names, so they can't look up light, water or whether the plant is safe for a cat. Most plant ID apps upload your photo to a server.</p>
+                        <p><span class="proj-label">Why I built it.</span> I wanted an identifier that keeps the photo on the device and says "not sure" or "that's not a plant" instead of guessing.</p>
+                        <div class="chips proj-chips"><span>Computer vision</span><span>Zero-shot CLIP</span><span>Prompt ensembling</span><span>Abstaining on low confidence</span><span>8-bit quantised embeddings</span><span>WebGPU, transformers.js</span></div>
+                        <div class="button_container">
+                            <a href="https://a-gantzia.github.io/plant-pal/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
+                            <a href="https://github.com/a-gantzia/plant-pal" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <article class="proj-card">
+                    <div class="proj-img proj-img-chart">
+                        <img src="images/projects/uplift-engine.jpg" alt="Qini curves comparing four uplift models" loading="lazy">
+                    </div>
+                    <div class="proj-body">
+                        <h5>Uplift engine: who should get the promotion?</h5>
+                        <p class="proj-metric"><strong>Targeting the top 20%</strong> by predicted uplift gave 950 extra visits, more than the 885 from treating everyone</p>
+                        <p><span class="proj-label">Problem.</span> An A/B test says whether a promotion works on average. A budget needs to know for whom. Ranking users by how likely they are to convert sends discounts to people who would have bought anyway.</p>
+                        <p><span class="proj-label">Why I built it.</span> After running experiments at work, "did it work?" is always followed by "for whom?". This takes a randomized test end to end: readout, uplift models, a targeting policy and an API, tested on synthetic data with a known answer and ready for Criteo's public uplift dataset.</p>
+                        <div class="chips proj-chips"><span>Causal inference</span><span>Uplift modeling (S, T, X-learners)</span><span>LightGBM</span><span>Qini, AUUC, bootstrap CIs</span><span>CUPAC variance reduction</span><span>FastAPI, Streamlit, Docker</span><span>29 tests, CI</span></div>
+                        <!-- Links hidden until github.com/a-gantzia/uplift-engine is public:
+                        <div class="button_container">
+                            <a href="https://github.com/a-gantzia/uplift-engine" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                        </div> -->
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <article class="proj-card">
+                    <a class="proj-img" href="https://a-gantzia.github.io/clear-skies/" target="_blank" rel="noopener">
+                        <img src="images/projects/clear-skies.jpg" alt="Clear Skies app: tonight's stargazing plan" loading="lazy">
+                        <span class="proj-badge">Live app</span>
+                    </a>
+                    <div class="proj-body">
+                        <h5>Clear Skies: the best stargazing plan for tonight</h5>
+                        <p class="proj-metric"><strong>11.7% higher view quality than a greedy plan,</strong> and better on all 468 benchmark nights</p>
+                        <p><span class="proj-label">Problem.</span> With two hours outside, some targets are about to set, others are still rising and the Moon washes out the galaxies near it. "Look at whatever's best right now" wastes the early slots.</p>
+                        <p><span class="proj-label">Why I built it.</span> It's an assignment problem in disguise, so it can be solved exactly: one target per 15-minute slot, with the Moon and the cloud forecast factored in.</p>
+                        <div class="chips proj-chips"><span>Optimization</span><span>Hungarian algorithm</span><span>Scoring model design</span><span>Benchmarking against baselines</span><span>Live weather API</span></div>
+                        <div class="button_container">
+                            <a href="https://a-gantzia.github.io/clear-skies/" class="project_button" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i>Try it</a>
+                            <a href="https://github.com/a-gantzia/clear-skies" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
+
+        <h5 class="projects-subhead">Research and school projects</h5>
+        <div class="row proj-row">
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <article class="proj-card proj-card-small">
+                    <div class="proj-img"><img src="images/projects/books.jpg" alt="Book covers" loading="lazy"></div>
+                    <div class="proj-body">
+                        <h5>Can you judge a book by its cover?</h5>
+                        <p>Predicted Kindle bestsellers from covers and titles: <strong>80% accuracy</strong> against a 51% baseline.</p>
+                        <div class="chips proj-chips"><span>Transfer learning</span><span>VGG16, ResNet152</span><span>Multimodal CNN + LSTM</span><span>Optuna</span></div>
+                        <p class="proj-date">2024</p>
+                        <div class="button_container">
+                            <a href="https://github.com/a-gantzia/judging-book-covers-and-titles" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                            <a href="docs/projects/Judging books Report.pdf" class="project_button project_button-ghost">Report</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <article class="proj-card proj-card-small">
+                    <div class="proj-img"><img src="images/projects/graph-db.jpg" alt="Graph data model" loading="lazy"></div>
+                    <div class="proj-body">
+                        <h5>Data Virtual Machines (IEEE Big Data 2022)</h5>
+                        <p>Co-authored paper on a graph-based model that lets non-engineers explore and query an organization's data visually.</p>
+                        <div class="chips proj-chips"><span>Graph data models</span><span>Data engineering</span><span>Published research</span></div>
+                        <p class="proj-date">2022</p>
+                        <div class="button_container">
+                            <a href="https://ieeexplore.ieee.org/document/10020508" class="project_button project_button-ghost" target="_blank" rel="noopener">Paper</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <article class="proj-card proj-card-small">
+                    <div class="proj-img"><img src="images/projects/diagnostics.jpg" alt="Fetal health monitoring" loading="lazy"></div>
+                    <div class="proj-body">
+                        <h5>Fetal health from CTG scans</h5>
+                        <p>Classified fetal health as healthy, suspect or pathological, using interpretable clustering.</p>
+                        <div class="chips proj-chips"><span>Multi-class classification</span><span>Interpretable ML</span><span>Optimization</span></div>
+                        <p class="proj-date">2023</p>
+                        <div class="button_container">
+                            <a href="docs/projects/Neonatal Diagnostics Project Report.pdf" class="project_button project_button-ghost">Report</a>
+                            <a href="docs/projects/Neonatal Diagnostics Presentation.pdf" class="project_button project_button-ghost">Slides</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-lg-3 col-md-6 col-sm-12">
+                <article class="proj-card proj-card-small">
+                    <div class="proj-img"><img src="images/projects/techsight.jpg" alt="Average data salary by US state" loading="lazy"></div>
+                    <div class="proj-body">
+                        <h5>TechSight: what should a data job pay?</h5>
+                        <p>Team Streamlit app: a salary model that cuts error by 29% against the median, plus a job matcher.</p>
+                        <div class="chips proj-chips"><span>Gradient boosting</span><span>TF-IDF matching</span><span>Fine-tuned text classifier</span><span>Streamlit</span></div>
+                        <p class="proj-date">Team project, 2023</p>
+                        <div class="button_container">
+                            <a href="https://github.com/a-gantzia/job-postings" class="project_button project_button-ghost" target="_blank" rel="noopener"><i class="fab fa-github"></i>Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+        <p class="projects-more"><a href="https://github.com/a-gantzia" target="_blank" rel="noopener"><i class="fab fa-github"></i> More on my GitHub</a></p>
     </div>
 </section>
 <!--End Portfolio Section-->
